@@ -87,8 +87,9 @@ footer{
     color: rgb(255, 255, 255);
     padding: 25px 80px;
     font-size: 2.5em;
+    border-radius: 5px;
     cursor: pointer;
-    border-radius: 25px;
+    border-radius: 50px;
     filter: drop-shadow(2px 2px 3px rgba(255, 255, 255, 1));
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     font-weight: bold;
